@@ -4,36 +4,35 @@ public class CellPhone {
     private int serialNumber;
     private String model;
     private String carrier;
-    private int phoneNumber;
+    private String phoneNumber;
     private String owner;
 
     public CellPhone() {
         serialNumber = 0;
         model = "";
         carrier = "";
-        phoneNumber = 0;
+        phoneNumber = "";
         owner = "";
 
-        this.serialNumber = serialNumber;
-        this.model = model;
-        this.carrier = carrier;
-        this.phoneNumber = phoneNumber;
-        this.owner = owner;
     }
+
 
     public String getModel() {
         return model;
     }
 
     public void setModel(String model) {
+
         this.model = model;
     }
 
     public int getSerialNumber() {
+
         return serialNumber;
     }
 
     public void setSerialNumber(int serialNumber) {
+
         this.serialNumber = serialNumber;
     }
 
@@ -45,11 +44,11 @@ public class CellPhone {
         this.carrier = carrier;
     }
 
-    public int getPhoneNumber() {
+    public String getPhoneNumber() {
         return phoneNumber;
     }
 
-    public void setPhoneNumber(int phoneNumber) {
+    public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
     }
 
